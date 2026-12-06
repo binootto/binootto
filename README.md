@@ -11,4 +11,5 @@ Profissional de tecnologia focado em resolver problemas reais, estruturar soluç
 #### O que estou explorando agora
 - 🔭 Trabalhando e CODANDO SEMPRE!
 - 🌱 Aprimorando: Análise de dados aplicada a processos, modelagem e consultas SQL, visualização com Power BI/Excel e arquitetura de sistemas e aplicações em nuvem/contêineres
-- 📫 Contato / Portfólio: https://linktr.ee/binotto
+- 📫 Contato / Portfólio: https://linktr.ee/binotto       /                  binootto.github.io
+
